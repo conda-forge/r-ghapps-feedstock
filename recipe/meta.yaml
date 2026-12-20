@@ -3,7 +3,7 @@
 
 package:
   name: r-ghapps
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 653abe4fffca014438579a436eb2719b1eaab967600ef99a5e78c23dfe9fa4a2
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
